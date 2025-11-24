@@ -1,0 +1,41 @@
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Async HTTP
+aiohttp==3.9.1
+asyncio==3.4.3
+
+# Web Scraping
+beautifulsoup4==4.12.2
+lxml==4.9.3
+playwright==1.40.0
+scrapy==2.11.0
+
+# PDF Processing
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+python-docx==1.1.0
+
+# Vector Database
+pinecone-client==3.0.0
+
+# AI/ML
+openai==1.6.1
+anthropic==0.8.1
+tiktoken==0.5.2
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.2
+schedule==1.2.0
+redis==5.0.1
+
+# Monitoring
+loguru==0.7.2
+prometheus-client==0.19.0
